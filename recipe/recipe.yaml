@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "1.32.0"
+  version: "1.32.2"
 
 package:
   name: cloudsmith-cli
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/c/cloudsmith-cli/cloudsmith_cli-${{ version }}.tar.gz
-  sha256: 82b59954a1d3e861d0da21df2493ba9ff56a20102a505a1961ab54a6c1827a8d
+  sha256: e332f5add89d1feeb7f9cc07aad8b95024e6375805b0902208472092b70b6917
 
 build:
   number: 0
